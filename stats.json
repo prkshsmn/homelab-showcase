@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "lastVerified": "2026-12-07",
+  "lastVerified": "2026-12-08",
   "dockerStacks": 14,
   "scheduledJobs": 43,
-  "jobRuns14d": 4602,
-  "jobSuccessRate14d": 0.9997827031725337,
+  "jobRuns14d": 4524,
+  "jobSuccessRate14d": 0.998894783377542,
   "status": "healthy"
 }
