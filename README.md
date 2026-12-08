@@ -22,11 +22,11 @@ file. Editing it directly will be overwritten on the next push; edit the source 
 
 - **14** Docker Compose stacks
 - **43** scheduled jobs that ran in the last 14 days
-- **4602** job runs in the last 14 days, **99.98%** success rate
+- **4524** job runs in the last 14 days, **99.89%** success rate
 - Status: **healthy**
 - Open inbound ports: **0**
 - Secrets encryption: **SOPS / age**
-- Last verified: **2026-12-07**
+- Last verified: **2026-12-08**
 
 ## Incidents
 
